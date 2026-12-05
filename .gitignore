@@ -1,0 +1,19 @@
+# Private project documents
+PRD.md
+ARCHITECTURE.md
+PHASES.md
+RULES.md
+DESIGN.md
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node and Expo
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
